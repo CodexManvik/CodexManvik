@@ -6,12 +6,17 @@ interned at niva bupa (claims adjudication with a local llm), techlearn (backend
 
 #### things i've built
 
-- **[intelliops](https://github.com/CodexManvik/intelliops)**: aiops platform for the deloitte capstone. groups alert storms into incidents, works out the root cause, fixes things on kubernetes and rolls back if the fix doesn't hold. the llm gets a short list of allowed actions and has to ask a human first. seven services, 860+ tests.
+- **[intelliops](https://github.com/CodexManvik/intelliops)**: aiops platform for the deloitte capstone. groups alert storms into incidents, works out the root cause, fixes things on kubernetes and rolls back if the fix doesn't hold. the llm gets a short list of allowed actions and has to ask a human first. seven services, first written in python and then rebuilt in rust against recordings of the original's behaviour: idle memory went from about 500 MiB to 111 MiB.
 - **[aethel](https://github.com/CodexManvik/Aethel)**: desktop agent that runs entirely on your machine. it writes down how it did each task as a markdown skill, and once a skill has worked the same way three times it skips the llm and just replays it. a small cpu model handles intent routing in ~0.2s (0.91 precision/recall). shipped v2 with an installer.
 - **[interview mirror](https://interview-mirror-hy2n.vercel.app)**: mock interviews with a three-person ai panel that actually takes turns, reads your body language in the browser and grades you on evidence from what you said. live, 1,200+ tests, built with [archit](https://github.com/Archit1030).
 - **[agentic rag](https://github.com/CodexManvik/Agentic-Rag-for-Distributed-Content)**: langgraph rag that says "not enough evidence" instead of making things up. comes with its own eval harness: 0.69 hit@k, 0.55 mrr, and it blocked every prompt injection in the test set.
 - **[deep watermarking](https://github.com/CodexManvik/Deep-Learning-Based-Watermarking)**: hides 256 bits inside an image where you can't see them (37.3 db psnr, 0.97 ssim) and they survive jpeg and noise. trained on 50k images.
 - **[floatchat](https://github.com/CodexManvik/FloatChat-AI)**: ask questions about ocean float data in plain english, get sql-backed answers and maps over 88k real measurements. sih 2025 national semi-finalist.
+- **[discord plugins](https://github.com/CodexManvik/discord-plugins)**: eighteen small betterdiscord plugins (mostly better favourites: gif previews, shareable categories, backups) plus a homebase screen that installs them. each is a single file, and there's a [site](https://codexmanvik.github.io/discord-plugins/) with a page for each.
+
+#### open source
+
+- fixed a bug in [clipy](https://github.com/clipy-recorder/clipy): when a model provider cut its answer off halfway, the moments code treated it as a final failure instead of retrying. [merged](https://github.com/clipy-recorder/clipy/pull/329).
 
 #### right now
 
@@ -20,7 +25,8 @@ interned at niva bupa (claims adjudication with a local llm), techlearn (backend
 
 #### stack
 
-- **languages:** python · sql · typescript · javascript
+- **languages:** python · rust · sql · typescript · javascript
+- **how i build:** claude code every day, and every other major ai coding assistant i've tried
 - **ml:** pytorch · tensorflow · keras · scikit-learn · numpy · pandas · opencv · mediapipe · hugging face
 - **llms:** langgraph · langchain · mcp · llama.cpp · ollama · azure openai · groq · whisper · rag · evals
 - **backend & data:** fastapi · flask · websockets · postgres · mysql · redis streams · chromadb · lancedb · pgvector
