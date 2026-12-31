@@ -1,4 +1,20 @@
-### hey, i'm manvik
+<img src="assets/room.svg" width="100%" alt="Manvik Talwar's pixel studio: a desk, a monitor scrolling recent commits, a bookshelf and a cat">
+
+The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+
+[GitHub](https://github.com/CodexManvik) · [Website](https://codexmanvik.github.io) · [LinkedIn](https://linkedin.com/in/manvik-talwar) · [Email](mailto:manvik.talwar@gmail.com)
+
+<img src="assets/about.svg" width="100%" alt="Manvik Talwar. Final-year CS (AI/ML). I build LLM systems that keep working when nobody's watching: retrieval, agents, local inference.">
+<img src="assets/stats.svg" width="100%" alt="Commits, pull requests, stars and best streak">
+<img src="assets/projects.svg" width="100%" alt="Projects">
+
+<a href="https://github.com/CodexManvik/intelliops"><img src="assets/intelliops.svg" width="49%" alt="intelliops: groups alert storms into incidents, proposes a fix and waits for a person to approve it"></a> <a href="https://github.com/CodexManvik/Deep-Learning-Based-Watermarking"><img src="assets/watermarking.svg" width="49%" alt="Deep-Learning-Based-Watermarking: hides 256 bits inside an image, invisibly"></a>
+<a href="https://github.com/CodexManvik/Aethel"><img src="assets/aethel.svg" width="49%" alt="Aethel: a desktop AI agent that runs entirely on your machine"></a> <a href="https://github.com/CodexManvik/Agentic-Rag-for-Distributed-Content"><img src="assets/agentic-rag.svg" width="49%" alt="Agentic RAG: says not enough evidence instead of making things up"></a>
+
+<img src="assets/activity.svg" width="100%" alt="The last 26 weeks of contributions, streaks and the 12-month total">
+
+<details>
+<summary><b>more about me: all projects, open source, stack</b></summary>
 
 final-year cs (ai/ml) at manipal university jaipur. i mostly build llm stuff that has to keep working when nobody's watching: retrieval, agents, local inference, and the unglamorous guardrails around them.
 
@@ -33,4 +49,4 @@ interned at niva bupa (claims adjudication with a local llm), techlearn (backend
 - **infra:** docker · kubernetes · prometheus · grafana · azure · github actions · vercel · render
 - **frontend & desktop:** react · tailwind · tauri · supabase
 
-[portfolio](https://codexmanvik.github.io) · [linkedin](https://linkedin.com/in/manvik-talwar) · [manvik.talwar@gmail.com](mailto:manvik.talwar@gmail.com)
+</details>
