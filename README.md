@@ -4,6 +4,10 @@ The monitor scrolls my latest commits; the shelf holds a book for each language 
 
 [GitHub](https://github.com/CodexManvik) · [Website](https://codexmanvik.github.io) · [LinkedIn](https://linkedin.com/in/manvik-talwar) · [Email](mailto:manvik.talwar@gmail.com)
 
+**Freelance AI/ML developer in Ghaziabad, India, working remotely anywhere.** I build RAG chatbots that show their sources, LLM agents that ask before they act, automation and startup MVPs.
+
+[Hire me](https://codexmanvik.github.io/services/india/ai-ml-developer/) · [Try a RAG chatbot](https://codexmanvik.github.io/services/rag-chatbot-developer/) · [What a chatbot costs](https://codexmanvik.github.io/services/india/ai-chatbot-cost/) · [All services](https://codexmanvik.github.io/services/)
+
 <img src="assets/about.svg" width="100%" alt="Manvik Talwar. Final-year CS (AI/ML). I build LLM systems that keep working when nobody's watching: retrieval, agents, local inference.">
 <img src="assets/stats.svg" width="100%" alt="Commits, pull requests, stars and best streak">
 <img src="assets/projects.svg" width="100%" alt="Projects">
@@ -18,7 +22,7 @@ The monitor scrolls my latest commits; the shelf holds a book for each language 
 
 final-year cs (ai/ml) at manipal university jaipur. i mostly build llm stuff that has to keep working when nobody's watching: retrieval, agents, local inference, and the unglamorous guardrails around them.
 
-interned at niva bupa (claims adjudication with a local llm), techlearn (backend analytics apis) and path infotech (enterprise rag on azure).
+interned at plexuscare (hospital documents to insurance claims), niva bupa (claims adjudication with a local llm), techlearn (backend analytics apis) and path infotech (enterprise rag on azure).
 
 #### things i've built
 
@@ -36,7 +40,7 @@ interned at niva bupa (claims adjudication with a local llm), techlearn (backend
 
 #### right now
 
-- interning at plexuscare
+- taking freelance ai/ml projects: remote anywhere, on site for the right one
 - looking for ai/ml roles, full-time from 2027
 
 #### stack
