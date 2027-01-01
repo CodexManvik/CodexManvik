@@ -4,7 +4,7 @@ The monitor scrolls my latest commits; the shelf holds a book for each language 
 
 [GitHub](https://github.com/CodexManvik) · [Website](https://codexmanvik.github.io) · [LinkedIn](https://linkedin.com/in/manvik-talwar) · [Email](mailto:manvik.talwar@gmail.com)
 
-**Freelance AI/ML developer in Ghaziabad, India, working remotely anywhere.** I build RAG chatbots that show their sources, LLM agents that ask before they act, automation and startup MVPs.
+**AI/ML engineer in Ghaziabad, India. Open to full-time roles from July 2027, and to freelance projects now, remote anywhere.** I build RAG chatbots that show their sources, LLM agents that ask before they act, automation and startup MVPs.
 
 [Hire me](https://codexmanvik.github.io/services/india/ai-ml-developer/) · [Try a RAG chatbot](https://codexmanvik.github.io/services/rag-chatbot-developer/) · [What a chatbot costs](https://codexmanvik.github.io/services/india/ai-chatbot-cost/) · [All services](https://codexmanvik.github.io/services/)
 
@@ -41,7 +41,7 @@ interned at plexuscare (hospital documents to insurance claims), niva bupa (clai
 #### right now
 
 - taking freelance ai/ml projects: remote anywhere, on site for the right one
-- looking for ai/ml roles, full-time from 2027
+- looking for ai/ml roles, full-time from july 2027
 
 #### stack
 
